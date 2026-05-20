@@ -1,0 +1,6 @@
+{
+  "name": "PCWorld Feed Aggregator",
+  "description": "An AI-powered full-stack technical feed reader and summarizer for PCWorld.al news.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
